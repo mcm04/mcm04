@@ -1,5 +1,22 @@
-## Hi there 👋
+# Hi, I'm Viviana 👋
 
+IT Support and Software Development Student.
+
+## Technologies
+- C
+- JavaScript
+- HTML
+- CSS
+
+## Currently Learning
+- Java
+- SQL
+- Object-Oriented Programming
+- Databases
+- Web Development
+
+## Projects
+- JAP Ecommerce Project
 <!--
 **mcm04/mcm04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
